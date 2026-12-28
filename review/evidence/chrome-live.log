@@ -1,0 +1,5 @@
+2026-12-28T12:26:42.395Z chrome 159.0.8154.113 Node v22.22.2 playwright-core 1.57.0 win32 x64 REALTIME
+PASS native rAF keyboard, real tab switch (trusted blur), freeze and explicit resume
+Realtime demo: wall ms 73230 sampled [frame,wave,score] [[1,1,0],[1368,2,1400],[2873,3,3200]]
+PASS native rAF file:// complete demo: frame 4387, hits 54, score 5400, shield 3
+PASS file:// offline; no HTTP(S) page requests; no page or console errors

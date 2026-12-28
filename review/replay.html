@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>回放台 · 回收站最后一班岗</title>
+  <link rel="stylesheet" href="replay.css">
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <svg aria-hidden="true" class="mark" width="40" height="40" viewBox="0 0 20 20">
+        <path fill="#79f2d4" d="M2 2h16v2h2v12h-2v2H2v-2H0V4h2z"/>
+        <path fill="#0c1632" d="M2 4h16v12H2z"/>
+        <path fill="#79f2d4" d="M4 6h2v8H4zm5 0h2v2h2v1h2v2h-2v1h-2v2H9z"/>
+      </svg>
+      <div><span class="kicker">LAST SHIFT / 01232</span><h1>轨道回放台</h1></div>
+    </div>
+    <a class="back" href="../game/index.html"><span aria-hidden="true">←</span> 返回游戏</a>
+  </header>
+  <main>
+    <div class="pick">
+      <label for="scene">复验场景</label>
+      <select id="scene"></select>
+      <span id="status" role="status">正在复算</span>
+    </div>
+    <section class="viewer" aria-label="回放画面与操作">
+      <div class="readout">
+        <span>波次 <strong id="wave">1/3</strong></span>
+        <span>得分 <strong id="score">0000</strong></span>
+        <span>护盾 <strong id="shield">3/3</strong></span>
+        <span id="phase">就绪</span>
+      </div>
+      <div class="screen">
+        <canvas id="view" width="960" height="1040" aria-label="游戏画面和复验标记"></canvas>
+      </div>
+      <div class="transport">
+        <input id="seek" type="range" value="0" min="0" max="1" step="1" aria-label="定位到指定测试步">
+        <div class="controls">
+          <button id="play" class="primary" type="button">▶ 播放</button>
+          <button id="reset" type="button">归零</button>
+          <button id="prev" type="button" aria-label="上一步">−1</button>
+          <button id="next" type="button" aria-label="下一步">+1</button>
+          <select id="speed" aria-label="播放倍速">
+            <option value="0.1">0.1×</option>
+            <option value="0.25">0.25×</option>
+            <option value="0.5">0.5×</option>
+            <option selected value="1">1×</option>
+            <option value="2">2×</option>
+            <option value="4">4×</option>
+          </select>
+        </div>
+        <div class="time">
+          <label for="jump">测试步</label><input id="jump" type="number" min="0" step="1" value="0">
+          <span id="limit">/ 1</span>
+          <span>逻辑帧 <b id="frame">0</b></span>
+        </div>
+      </div>
+    </section>
+    <section class="details" aria-label="场景核对">
+      <div class="section">
+        <div class="row">
+          <h2 id="name"></h2>
+          <span id="result"></span>
+        </div>
+        <p id="intro"></p>
+        <div class="expect">
+          <h3>预期结果</h3><p id="expected"></p>
+          <h3>全段实测</h3><p id="actual"></p>
+        </div>
+        <p id="guide" hidden>橙色虚线圈标记碎片初始边界，青线标记脉冲路径，绿色十字标记首次相交点。t 为本步经过的比例。</p>
+      </div>
+      <div class="section live">
+        <div class="row">
+          <h2>当前状态</h2>
+          <button id="download" type="button">↓ 逐步 CSV</button>
+        </div>
+        <div class="telemetry">
+          <div>输入 <b id="mask">—</b></div><div>艇位 X <b id="x">240</b></div>
+          <div>碎片 <b id="rocks">0</b></div><div>脉冲 <b id="shots">0</b></div>
+        </div>
+        <div class="row">
+          <h3>事件记录</h3>
+          <span id="historyHint">点选可定位</span>
+        </div>
+        <div id="history" aria-label="最近事件"></div>
+      </div>
+      <div class="help">空格播放或停下，方向键逐步查看。暂停测试中，测试步继续计数，游戏逻辑帧保持不变。</div>
+    </section>
+  </main>
+  <noscript>请启用 JavaScript 以运行复验。</noscript>
+  <script src="../game/waves.js"></script>
+  <script src="../game/engine.js"></script>
+  <script src="../game/sky.js"></script>
+  <script src="../game/art.js"></script>
+  <script src="../game/tape.js"></script>
+  <script src="cases.js"></script>
+  <script src="replay.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="760" viewBox="0 0 1120 760" role="img" aria-labelledby="title desc">
+  <title id="title">拾光号 · 轨道回收艇正投影草图</title>
+  <desc id="desc">俯视三角短翼艇。象牙白机身、琥珀色翼带、青蓝舱窗和双喷口。居中单发射器朝向画面上方。</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#233650" stroke-width="1" fill="none"/></pattern>
+    <g id="wing" stroke="#0a182b" stroke-width="7" stroke-linejoin="round">
+      <path fill="#87aac6" d="M-29 -27L-98 -15L-225 98L-236 146L-127 114L-41 91Z"/>
+      <path fill="#fff9df" d="M-57 -21L-105 -36L-222 91L-228 112L-115 84L-45 67Z"/>
+      <path fill="#ffbd53" d="M-179 44L-150 12L-130 87L-173 98Z"/>
+      <path fill="#345676" d="M-100 -63L-88 -98L-78 -63L-72 91L-105 98Z"/>
+      <path fill="#ffbd53" d="M-103 -26V-52H-77L-74 -24Z"/>
+      <rect x="-103" y="79" width="50" height="63" rx="8" fill="#cfdfec"/>
+      <path fill="#263d62" d="M-98 125H-56V150H-98Z"/>
+      <path stroke="none" fill="#67f6e6" d="M-95 150H-59L-66 169L-78 201L-92 170Z"/>
+      <path stroke="none" fill="#f7ffff" d="M-88 150H-67L-78 178Z"/>
+    </g>
+    <g id="ship">
+      <use href="#wing"/><use href="#wing" transform="scale(-1 1)"/>
+      <g stroke="#0a182b" stroke-width="7" stroke-linejoin="round">
+        <path fill="#bfd9e8" d="M0 -182L24 -149L64 11L55 96L32 129H-32L-55 96L-64 11L-24 -149Z"/>
+        <path stroke="none" fill="#fff9df" d="M0 -176L-20 -147L-60 15L-50 91L-30 126L0 125Z"/>
+        <path fill="#ffbd53" d="M-34 -107L-26 -138H26L34 -107Z"/>
+        <path fill="#2e5079" d="M-42 -18L-21 -71H21L42 -18L33 35L0 61L-33 35Z"/>
+        <path fill="#25c9df" d="M-32 -14L-14 -58H14L32 -14L24 25L0 42L-24 25Z"/>
+        <path stroke="none" fill="#aefff3" d="M-25 -12L-12 -53H11L-5 -13L-17 3Z"/>
+        <path fill="#faa53d" d="M-29 74H29L17 125H-17Z"/>
+      </g>
+    </g>
+  </defs>
+  <rect width="1120" height="760" fill="#0b1528"/>
+  <rect x="36" y="125" width="1048" height="504" rx="8" fill="url(#grid)" stroke="#37526e"/>
+  <g font-family="Microsoft YaHei, sans-serif" fill="#edf7ff">
+    <text x="48" y="56" font-size="15" font-family="monospace" letter-spacing="3" fill="#76e8cf">ORBIT 01232   /   SKIFF   01</text>
+    <text x="46" y="98" font-size="30" font-weight="bold">拾光号　轨道回收艇</text>
+    <text x="1066" y="94" font-size="17" text-anchor="end" fill="#a1bdd8">造型参考　·　俯视　·　机首向上</text>
+    <path fill="none" d="M408 141V613M72 388H704" stroke="#638fb0" stroke-dasharray="6 7"/>
+    <use href="#ship" transform="translate(408 384)"/>
+    <g fill="none" stroke-width="2" stroke="#7ae6d4">
+      <path d="M408 201V153M397 164L408 153L419 164M388 216H255L218 180H72M273 439L227 369H72M446 383L564 290H716M498 533L588 569H718"/>
+      <circle cx="273" cy="439" r="5"/><circle cx="446" cy="383" r="5"/>
+    </g>
+    <g font-size="17">
+      <text x="73" y="169">单一脉冲出口</text><text x="73" y="357">两翼琥珀色识别带</text>
+      <text x="583" y="278">青蓝舱窗</text><text x="589" y="555">双喷口尾焰</text>
+    </g>
+    <path stroke="#3a5677" d="M758 156V598"/>
+    <text x="798" y="195" fill="#69ffda" font-size="16" font-weight="bold">小尺寸识别</text>
+    <use href="#ship" transform="translate(911 305) scale(.34)"/>
+    <g fill="#b4cde6" font-size="17">
+      <text x="797" y="442">三角轮廓，短翼外展。</text><text x="797" y="477">缩小时优先保留亮色机首、</text>
+      <text x="797" y="510">舱窗和两个蓝色喷口。</text><text x="797" y="559">尾焰只作视觉提示。</text>
+    </g>
+    <g font-family="monospace" font-size="16">
+      <path fill="#fff9df" d="M50 674h42v36H50z"/><text x="110" y="698">#FFF9DF</text>
+      <path fill="#ffbd53" d="M310 674h42v36h-42z"/><text x="370" y="698">#FFBD53</text>
+      <path fill="#25c9df" d="M570 674h42v36h-42z"/><text x="630" y="698">#25C9DF</text>
+      <path fill="#67f6e6" d="M830 674h42v36h-42z"/><text x="890" y="698">#67F6E6</text>
+    </g>
+  </g>
+</svg>

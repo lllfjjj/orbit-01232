@@ -1,0 +1,34 @@
+PASS decimal tie t=0.5 | defeat t=0.25 cancels later hit t=0.5
+ORBIT-01232 | node v22.22.2 | VERIFY
+PASS input/waves.csv and game/waves.js | 14 + 18 + 22 rows matched
+PASS R01 三波满分回放 | 第 4387 步，波次 1 → 2 → 3，命中 54 枚，得 5400 分，护盾 3 点，已通关。
+PASS R02 三漏与结束冻结 | 护盾 3 → 2 → 1 → 0，最后一帧 516，得 0 分，终局保持不变。
+PASS R03 暂停 120 步 | 完整冻结 120 步，逻辑帧 15 → 15 → 16，恢复与单步基准一致。
+PASS R04 失守后重开 | 重开帧 0，波次 1，得 0 分，护盾 3 点，90 步轨迹一致。
+PASS R05 逆序近点 | 交点 #1 t=0.7，#2 t=0.2。命中 #2（t=0.2），得 100 分，剩 1 枚碎片、0 道脉冲，护盾 3 点。
+PASS R06 精确擦边 | 交点 #1 t=0.85，#2 t=0.35。命中 #2（t=0.35），得 100 分，剩 1 枚碎片、0 道脉冲，护盾 3 点。
+PASS R07 错开一个单位 | 交点 #1 无，#2 无。无命中或漏过，得 0 分，剩 2 枚碎片、1 道脉冲，护盾 3 点。
+PASS R08 同帧双发 | 命中 #1（t=0.2），得 100 分，剩 0 枚碎片、1 道脉冲，护盾 3 点。
+PASS R09 相对运动 | 交点 #1 t=0.38。命中 #1（t=0.38），得 100 分，剩 0 枚碎片、0 道脉冲，护盾 3 点。
+PASS R10 同刻先命中 | 交点 #1 t=0.5。命中 #1（t=0.5），得 100 分，剩 0 枚碎片、0 道脉冲，护盾 3 点。
+PASS R11 先漏后相交 | 交点 #1 t=0.75。漏过 #1（t=0.5），得 0 分，剩 0 枚碎片、1 道脉冲，护盾 2 点。
+PASS R12 步首与步尾 | 命中 #1（t=0），命中 #2（t=1），得 200 分，剩 0 枚碎片、0 道脉冲，护盾 3 点。
+PASS R13 双脉冲继续 | 命中 #2（t=0.2），命中 #1（t=0.9），得 200 分，剩 0 枚碎片、0 道脉冲，护盾 3 点。
+PASS R14 同刻按编号排序 | 命中 #1（t=0.220096），得 100 分，剩 1 枚碎片、0 道脉冲，护盾 3 点。
+PASS R15 左右边界 | 第 50、60、160 步艇位依次为 24、24、456，全程无越界。
+SHA256 5429d7f3f2c3f8b79b55361a05dfbc353f64207fb6529822764a70e5188339df review/data/R01.csv
+SHA256 724d89aff12bc358464900cd8d15a973555789296d255736572a8bdbda62778f review/data/R02.csv
+SHA256 cae13d5e45824959cb0e770894eaa8a070dd8ab36738f13f05bf180ad47777de review/data/R03.csv
+SHA256 024b87a5caf12c26bde913a5a7fb5f5244513205fd2889d15cd33f26b7ee5a55 review/data/R04.csv
+SHA256 604613fb8b8f788c6ae51736f212655d9293899e15afe2ea8768ff38cc1bf0fb review/data/R05.csv
+SHA256 fa27a7574603a8ca3523300c5ee2176748d508f42ca7cfb7d3a75fb231c45a09 review/data/R06.csv
+SHA256 c95de8bbe60fb97af0fdf2cb8ac280c6afcce2d3f2a00faa941653a947aaae56 review/data/R07.csv
+SHA256 277e52aa5ff59c4cac7fc0c9a8d56640249501d80eb258ec98ecfdb7750add5f review/data/R08.csv
+SHA256 c75afaf594d571852c9a6f85fc2c33334cf63d0ba5ca130f4f31cd62e3979e11 review/data/R09.csv
+SHA256 3c3330b655230f4054876aaccbf12e5a63bf97b79dc62cd03ac01e39631a9770 review/data/R10.csv
+SHA256 d07425af6b035357f25649cc8d7e1b9f03a35eea3a4722b707aeb47a2f93ee9e review/data/R11.csv
+SHA256 09407b497dd11cb9a12d1eb61bdb068a9beb794a43e222a622a366aa47b9438c review/data/R12.csv
+SHA256 39e0273ad82c50b165ea380d23cff0b4aa4c1769e99b3b56a56a2ef895ddc388 review/data/R13.csv
+SHA256 d9c7cda41da9964a002d4c33a278fd8cb360c18f5dab6c6fd36b7f15f5dd8b7c review/data/R14.csv
+SHA256 25aef7c533b840c3011851b412626507847d8f3b351f3302b0af2cff6f1c4126 review/data/R15.csv
+PASS 15/15 | 5891 state rows per run | two runs identical | CSV matched

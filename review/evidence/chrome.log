@@ -1,0 +1,18 @@
+2026-12-28T12:26:53.812Z chrome 159.0.8154.113 Node v22.22.2 playwright-core 1.57.0 win32 x64 CONTROLLED
+PASS geometry 1440x900 {"w":1440,"h":900,"game":[249,120,656,711],"hudOverlap":false,"touchOverlap":false,"touch":false,"outside":false}
+PASS sound control, keyboard hit, pause 120 input steps, explicit resume +1, 5s stall capped at 6
+PASS dispatched blur during held direction, frozen 180 steps and no stale input
+PASS restart, leaks 3>2>1>0, lost/frozen, in-memory replay and full reset
+PASS non-empty player replay, state identical at frame 209 and loss at 617
+PASS low refresh (100ms) demo wave switches 1365,2869 / won 4387,5400,3
+PASS geometry 390x844 {"w":390,"h":844,"game":[17,236,356,386],"hudOverlap":false,"touchOverlap":false,"touch":true,"outside":false}
+PASS touch fire begins new live run after demo win
+PASS 390x844 CDP touch: held fire, simultaneous left+fire, right, cancel, pause & resume
+PASS geometry 320x568 {"w":320,"h":568,"game":[17,137,286,310],"hudOverlap":false,"touchOverlap":false,"touch":true,"outside":false}
+PASS 320x568 CDP touch: held fire, simultaneous left+fire, right, cancel, pause & resume
+PASS geometry 740x360 {"w":740,"h":360,"game":[128,58,266,288],"hudOverlap":false,"touchOverlap":false,"touch":true,"outside":false}
+PASS 740x360 CDP touch: held fire, simultaneous left+fire, right, cancel, pause & resume
+PASS geometry 844x390 {"w":844,"h":390,"game":[155,64,288,312],"hudOverlap":false,"touchOverlap":false,"touch":true,"outside":false}
+PASS 844x390 CDP touch: held fire, simultaneous left+fire, right, cancel, pause & resume
+PASS replay lab: 15/15, scrub, step, play/pause/reset, all 15 CSV downloads byte-for-byte identical
+PASS file:// offline; no HTTP(S) page requests; no page or console errors

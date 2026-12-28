@@ -1,0 +1,3 @@
+scene,step,action,mask,frame,phase,wave,wave_frame,score,shield,ship_x,cooldown,rocks_id_x_y_r_vx_vy,shots_id_x_y_vx_vy,events_type_id_shotId_t_x_y
+R05,0,,0,0,playing,1,0,0,3,240,0,1:140:160:12:0:0|2:140:200:12:0:0,1:140:228:0:-80,
+R05,1,,0,1,playing,1,1,100,3,240,0,1:140:160:12:0:0,,hit:2:1:0.2:140:200

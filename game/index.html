@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <title>回收站最后一班岗 · ORBIT 01232</title>
+  <link rel="stylesheet" href="console.css">
+</head>
+<body data-screen="ready">
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <main>
+    <header>
+      <div class="brand">
+        <svg viewBox="0 0 36 32" aria-hidden="true" shape-rendering="crispEdges">
+          <path fill="#885477" d="M13 3h11v3h4v5h3v12h-4v4h-4v3H12v-3H8v-5H5V11h4V6h4z"/>
+          <path fill="#ff9c41" d="M13 3h11v3h4v6h-4v7h-4v4H8v-2H5V11h4V6h4z"/>
+          <path fill="#ffe697" d="M13 3h9v3h-6v3h-5v7H5v-5h4V6h4z"/>
+          <path fill="#080f27" d="M5 17h5v-2h6v-2h6v-3h6V7h4v6h-4v3h-6v3h-6v2h-6v2H5z"/>
+          <path fill="#9effec" d="M0 18h3v3h5v-2h6v-2h6v-3h5v-3h5V8h3V5h-4V3h7v7h-3v3h-4v3h-5v3h-6v2h-5v2H8v2H0z"/>
+        </svg>
+        <canvas id="brand" aria-label="ORBIT"></canvas><span>01232</span>
+      </div>
+      <nav aria-label="游戏控制">
+        <button id="sound" aria-pressed="true" aria-label="音效开关" title="音效开关">
+          <svg viewBox="0 0 20 20"><path d="M2 7h4l5-4v14l-5-4H2z" fill="currentColor" stroke="none"/>
+          <path class="audible" d="M14 6q3 4 0 8M17 3q4 7 0 14"/><path class="silent" d="M14 7l5 6m0-6-5 6"/></svg>
+        </button>
+        <button id="pause" aria-label="暂停" title="暂停或继续 (P)" disabled>
+          <svg viewBox="0 0 20 20"><path class="hold" d="M6 3v14M14 3v14" stroke-width="4"/><path class="play" d="M5 3l12 7-12 7z" fill="currentColor"/></svg>
+          <span>暂停</span>
+        </button>
+        <button id="restart" aria-label="重新开始" title="重新开始 (R)">
+          <svg viewBox="0 0 20 20"><path d="M3 9a7 7 0 1 1 1 5M3 3v6h6"/></svg><span>重开</span>
+        </button>
+      </nav>
+    </header>
+    <div class="instrument">
+      <section class="viewport" aria-label="拦截区">
+        <canvas width="960" height="1040" id="field" aria-label="回收艇、碎片和空间站护盾"></canvas>
+        <div class="corners"></div>
+        <div id="screen">
+          <h1><canvas width="480" height="220" id="logo" aria-label="回收站最后一班岗">回收站最后一班岗</canvas></h1>
+          <div class="banner" role="status">
+            <div id="signal"></div>
+            <h2 id="message"></h2>
+            <p id="detail"></p>
+          </div>
+          <button id="go"><i></i><span>开始值班</span></button>
+          <small id="hint">或按空格键开始</small>
+        </div>
+        <div id="waveNotice" hidden></div>
+        <div id="demoTag" hidden>▶ 演示中</div>
+      </section>
+      <aside>
+        <section class="stats">
+          <div class="score"><h3>回收得分</h3><canvas id="points" aria-label="0"></canvas></div>
+          <div class="wave">
+            <h3>当前波次</h3><div class="count"><strong id="number">01</strong><em>/ 03</em></div>
+            <div id="track"><i></i><i></i><i></i></div>
+          </div>
+          <div class="shields">
+            <h3>空间站护盾</h3>
+            <div id="shields" aria-label="3 点护盾"></div>
+          </div>
+        </section>
+        <section class="guide">
+          <h3><i></i>值班手册</h3>
+          <p>拦截三波碎片，守住防线。<br>每漏过一枚，损失一格护盾。</p>
+          <div class="keyrow"><span>左右移动</span><kbd>←</kbd><kbd>→</kbd></div>
+          <div class="keyrow"><span>按住连射</span><kbd>空格</kbd></div>
+          <div class="keyrow"><span>暂停 / 继续</span><kbd>P</kbd></div>
+        </section>
+        <button id="demo"><svg viewBox="0 0 20 20"><path d="M3 4v12l8-6zM14 4v12"/></svg><span>观看演示</span></button>
+      </aside>
+    </div>
+    <div id="touch" aria-label="触控操作区">
+      <button data-bit="1" aria-label="向左"><svg viewBox="0 0 20 20"><path d="M3 10l10-8v16z"/></svg></button>
+      <button data-bit="2" aria-label="向右"><svg viewBox="0 0 20 20"><path d="M17 10 7 2v16z"/></svg></button>
+      <button data-bit="4" aria-label="发射"><svg viewBox="0 0 20 20"><path d="M11 1 3 12h6v7l8-11h-6z"/></svg>发射</button>
+    </div>
+    <footer><span id="help">按住发射可连射 · 拦截三波，守住护盾</span><button id="mobileDemo">观看演示</button></footer>
+  </main>
+  <script src="waves.js"></script>
+  <script src="engine.js"></script>
+  <script src="sky.js"></script>
+  <script src="art.js"></script>
+  <script src="lettering.js"></script>
+  <script src="tape.js"></script>
+  <script src="console.js"></script>
+</body>
+</html>
